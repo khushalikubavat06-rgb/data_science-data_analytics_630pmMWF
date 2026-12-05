@@ -1,0 +1,2 @@
+tuple is immutable and it is used as data structures in python.
+tuple is defined inside of python in () bracket

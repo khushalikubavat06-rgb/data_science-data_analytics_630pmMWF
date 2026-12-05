@@ -68,6 +68,7 @@ Types:
 5. Linked List
 6. Array
 
+
 ### 1. List
 
 A List stores multiple items in a single variable.
