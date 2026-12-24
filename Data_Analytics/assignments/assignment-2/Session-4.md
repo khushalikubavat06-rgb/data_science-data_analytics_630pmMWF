@@ -1,3 +1,7 @@
+
+
+# Session-4
+
 Que 1.
 <p>Decode four SKU codes written as variables in 'kirana_names.ipynb': 'KIR-2026-0042-AMD', 'KIR-2025-0107-SRT', 'KIR-2026-0003-BRD' and 'KIR-2024-0999-RJK'. Use only indexing and slicing, including a negative index, to print the year as int, the serial as int (0042 becomes 42), the branch code, and the whole code reversed with [::-1]. Constraint: Slice by position; do not use split().</p>
 

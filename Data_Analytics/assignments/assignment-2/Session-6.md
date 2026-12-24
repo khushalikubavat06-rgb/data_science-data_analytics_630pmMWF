@@ -1,3 +1,7 @@
+
+
+# Session-6
+
 Que 1.
 <p>Create 'coaching_dicts_sets.ipynb' with fee_ledger mapping names to fees paid in rupees: Meet 12000, Dhara 24000, Naina 18000, Parth 24000, Ishita 6000, Zoya 12000. Add 'Rahil' with 9000, add 3000 to Meet using +=, remove Parth with pop() and print the removed amount, and print fee_ledger.get('Yash', 0). Print keys(), values(), items() and the sum of values, which must be 84000.</p>
 

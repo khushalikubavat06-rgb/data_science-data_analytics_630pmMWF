@@ -1,0 +1,26 @@
+
+# Session-24
+
+Que 1.
+<p>Create 'aqi_tracker.ipynb' for a fictional 'CityAir Tracker' and fetch today's hourly PM2.5 for 10 cities from the Open-Meteo air quality API ('https://air-quality-api.open-meteo.com/v1/air-quality') with hourly='pm2_5', forecast_days=1 and timezone='Asia/Kolkata'. Cities: Ahmedabad 23.03 72.58, Surat 21.17 72.83, Vadodara 22.31 73.18, Rajkot 22.30 70.80, Mumbai 19.08 72.88, Delhi 28.61 77.21, Pune 18.52 73.86, Bengaluru 12.97 77.59, Chennai 13.08 80.27, Kolkata 22.57 88.36. Store 24 values per city in a dictionary. Hint: Some hours can come back as None; keep them as None.</p>
+
+![alt text](image-84.png)
+
+![alt text](image-85.png)
+
+![alt text](image-86.png)
+
+Que 2.
+<p>For each city in 'aqi_tracker.ipynb', compute first_pm25 (hour 0), last_pm25 (hour 23), change_pct = (last - first) / first * 100 rounded to 2 decimals (None if first is 0 or missing), high_pm25, low_pm25 and avg_pm25 rounded to 2 (ignoring None). Save the 10 rows to 'aqi_tracker.csv' with city plus those six columns (7 columns).</p>
+
+
+![alt text](image-87.png)
+
+![alt text](image-88.png)
+
+Que 3.
+<p>Finish by saving the raw hourly readings as 'aqi_hourly_raw.json' (10 cities, 24 values each). Read both files back and print checks that the CSV has 10 rows and 7 columns and every city in the JSON has 24 values. Print a table of cities sorted by avg_pm25 from highest to lowest. Run Restart & Run All and submit the notebook and both files.</p>
+
+![alt text](image-89.png)
+
+![alt text](image-90.png)

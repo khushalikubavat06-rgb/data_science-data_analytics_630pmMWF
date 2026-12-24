@@ -1,3 +1,7 @@
+
+
+# Session-3
+
 Que 1.
 <p>Create 'bike_types.ipynb' and store a used two-wheeler dealer's quotation as strings: price_text = '48500', accessories_text = '1250.50', insurance_text = '3299.50', rto_text = '1800', km_text = '32000' and owner_count_text = '2'. Convert the four money values to float and km and owners to int, print each value with its type() before and after conversion, and print the on-road total rounded to 2 decimals. It must show 54850.0.</p>
 

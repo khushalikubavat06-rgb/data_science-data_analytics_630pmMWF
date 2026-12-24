@@ -1,3 +1,7 @@
+
+
+# Session-7
+
 Que 1.
 <p>Create 'nbfc_rules.ipynb' for a fictional NBFC you name, with an if/elif/else block that sets risk_band from credit_score: 750 or more is 'Prime', 700 or more 'Good', 600 or more 'Watch', otherwise 'Reject'. Copy the block into six cells and test credit_score = 790, 750, 700, 649, 600 and 599. The bands must print Prime, Prime, Good, Watch, Watch and Reject.\</p>
 

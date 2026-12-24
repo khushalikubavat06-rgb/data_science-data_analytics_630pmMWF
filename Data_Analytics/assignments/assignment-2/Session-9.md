@@ -1,3 +1,7 @@
+
+
+# Session-9
+
 Que 1.
 <p>Create 'tiffin_functions.ipynb' and define delivery_charge(distance_km, base=20, per_km=6): up to 2 km costs base, and beyond that it adds per_km for every extra km. Test delivery_charge(1.5) = 20, delivery_charge(5) = 38, delivery_charge(5, per_km=8) = 44 and delivery_charge(distance_km=10, base=30) = 78, printing each result. Hint: Keyword arguments let you skip the middle default.</p> 
 

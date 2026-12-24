@@ -1,3 +1,7 @@
+
+
+# Session-5
+
 Que 1.
 <p>Create 'coaching_marks.ipynb' for a fictional coaching class you name. Make students = ['Meet', 'Dhara', 'Krish', 'Naina', 'Parth', 'Ishita'] and marks = [34, 41, 28, 45, 39, 47] (out of 50). Use append() for 'Zoya' with 36, extend() for ['Rahil', 'Tisha', 'Yash'] with [30, 44, 38], and pop() to remove the student at index 2 and the matching mark. Print both lists and len() after each change; both must end with 9 items. Constraint: Do not use loops.</p>
 

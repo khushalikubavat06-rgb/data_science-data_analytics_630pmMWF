@@ -1,3 +1,7 @@
+
+
+# Session-8
+
 Que 1.
 <p>Create 'tiffin_week.ipynb' for a fictional tiffin service you name. With days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] and orders = [30, 40, 35, 50, 45, 60, 25], use a for loop with enumerate(days, start=1) to print lines like 'Day 1 Mon: 30 orders, running total 30'. After the loop print the weekly total (285) and average (40.71). Constraint: Do not use sum() or functions.</p>
 
